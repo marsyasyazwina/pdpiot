@@ -1,0 +1,93 @@
+.admin-detail-container {
+  background-color: #f9f8f4;
+  min-height: 100vh;
+  padding: 20px 15px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.header-top { display: flex; justify-content: space-between; margin-bottom: 25px; }
+.header-right { display: flex; gap: 15px; align-items: center; }
+.icon-btn { background: white; border: none; border-radius: 12px; padding: 10px; cursor: pointer; display: flex; }
+.profile-circle { width: 45px; height: 45px; background: #d9d9d9; border-radius: 50%; }
+
+.detail-card {
+  background-color: white;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+
+.sub-header-maroon {
+  background-color: #901313;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.back-btn { background: none; border: none; color: white; display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; }
+.detail-title { font-size: 14px; font-weight: bold; margin: 0; }
+
+.detail-content {
+  padding: 15px;
+  background-color: #f9f8f4;
+}
+
+
+.status-sensor {
+  background-color: #901313;
+  border-radius: 8px;
+  padding: 15px;
+  color: white;
+  margin-bottom: 15px;
+}
+.section-label { font-size: 14px; font-weight: bold; margin-bottom: 12px; margin-top: 0; }
+.sensor-item { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; font-size: 13px; }
+
+
+.device-control {
+  background-color: #901313;
+  border-radius: 8px;
+  padding: 15px;
+  color: white;
+}
+.control-item { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.control-left { display: flex; align-items: center; gap: 12px; font-size: 13px; }
+
+
+.toggle-switch {
+  width: 60px;
+  height: 24px;
+  border-radius: 20px;
+  padding: 2px 5px;
+  display: flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+}
+.toggle-switch.off { background-color: #6a8ba3; justify-content: flex-end; }
+.toggle-switch.on { background-color: #c9524e; justify-content: flex-start; }
+.toggle-circle { width: 18px; height: 18px; background: white; border-radius: 50%; position: absolute; }
+.toggle-switch.off .toggle-circle { left: 4px; }
+.toggle-switch.on .toggle-circle { right: 4px; }
+
+.log-text { font-size: 11px; margin-top: 20px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.2); }
+
+
+.bottom-nav-detail {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  background: #fdfcf9;
+  border-radius: 40px;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px;
+}
+.nav-btn { background: none; border: none; color: #888; cursor: pointer; }
+.nav-btn.active { color: #901313; }
