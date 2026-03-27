@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowLeft, Monitor, User, Thermometer, Box, Wind, Sun, Home, LogOut, Bell } from 'lucide-react';
 import './SecurityDetail.css';
+import logo from "../../assets/logopdp.png";
 
 const SecurityDetail = () => {
   const [acOn, setAcOn] = useState(false);
@@ -15,7 +16,7 @@ const SecurityDetail = () => {
   
   <div className="right-group">
     <button className="icon-box shadow"><Bell size={20} /></button>
-    <div className="profile-img shadow"></div>
+    <img src={logo} alt="Logo" className="logo-image" />
   </div>
 </div>
 

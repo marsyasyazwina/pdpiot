@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to bottom, #e00000 0%, #f2bcbc 45%, #e00000 100%);
+}
+
+.login-content {
+  width: 100%;
+  max-width: 400px; 
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  padding: 20px 10px;
+}
+
+/* HEADER ATAS */
+.top-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.logo-circle-small {
+  width: 50px;
+  height: 50px;
+  background: #e5e5e5;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  color: white;
+  font-size: clamp(16px, 4vw, 20px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.middle-section {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-text {
+  text-align: center;
+  color: white;
+  font-weight: 600;
+  font-size: clamp(18px, 5vw, 22px);
+  margin-bottom: 40px;
+  line-height: 1.4;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 16px;
+  z-index: 2;
+}
+
+.input-field {
+  width: 100%;
+  padding: 16px 20px 16px 50px;
+  border-radius: 35px;
+  border: none;
+  outline: none;
+  background: #c90000;
+  color: white;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.input-field::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.login-button {
+  margin-top: 20px;
+  width: 80%; 
+  padding: 15px;
+  border-radius: 35px;
+  border: none;
+  background: #e0e0e0;
+  color: #000;
+  font-weight: 700;
+  font-size: 16px;
+  align-self: center; 
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 380px) {
+  .login-content {
+    padding: 10px;
+  }
+  .login-button {
+    width: 100%;
+  }
+}

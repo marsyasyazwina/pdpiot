@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom'; 
 import './ManagerDetail.css';
+import logo from "../../assets/logopdp.png";
 
 const ManagerDetail = () => {
   const navigate = useNavigate(); 
@@ -60,7 +61,7 @@ const ManagerDetail = () => {
           </svg>
         </button>
         <h1 className="md-title">Detail log bulanan</h1>
-        <div className="md-profile-circle"></div>
+        <img src={logo} alt="Logo" className="logo-image" />
       </header>
 
       <main className="md-content">

@@ -2,6 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom'; // Import navigasi
 import { Search, Bell, LogOut, User, Video, Home, Monitor } from 'lucide-react';
 import './SecurityDashboard.css';
+import logo from "../../assets/logopdp.png";
 
 const SecurityDashboard = () => {
   const navigate = useNavigate(); // Inisialisasi navigasi
@@ -19,7 +20,7 @@ const SecurityDashboard = () => {
         <button className="icon-btn shadow logout-btn"><LogOut size={20} /></button>
         <div className="header-right">
           <button className="icon-btn shadow"><Bell size={20} /></button>
-          <div className="profile-circle shadow"></div>
+          <img src={logo} alt="Logo" className="logo-image" />
         </div>
       </header>
 

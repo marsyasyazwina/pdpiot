@@ -91,3 +91,12 @@
 }
 .nav-btn { background: none; border: none; color: #888; cursor: pointer; }
 .nav-btn.active { color: #901313; }
+
+.logo-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}

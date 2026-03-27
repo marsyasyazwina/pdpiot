@@ -3,6 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import { Bell, LogOut, ChevronRight, Home } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer, CartesianGrid, Tooltip } from 'recharts';
 import './Manager.css';
+import logo from "../../assets/logopdp.png";
+
+
 
 const data = [
   { day: "Mon", kwh: 90 }, { day: "", kwh: 130 }, { day: "", kwh: 95 }, { day: "", kwh: 85 },
@@ -27,7 +30,7 @@ export default function ManagerDashboard() {
           <button className="icon-btn-square">
             <Bell size={24} color="#000000" strokeWidth={2.5} />
           </button>
-          <div className="profile-circle"></div>
+          <img src={logo} alt="Logo" className="logo-image" />
         </div>
       </header>
 

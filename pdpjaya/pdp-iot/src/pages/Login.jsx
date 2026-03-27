@@ -1,6 +1,7 @@
 import React from 'react';
 import { FaUser, FaLock } from "react-icons/fa";
 import "./Login.css";
+import logo from "../assets/logopdp.png";
 
 function Login() {
   return (
@@ -8,7 +9,9 @@ function Login() {
       <div className="login-content">
         
         <header className="top-header">
-          <div className="logo-circle-small"></div>
+         <div className="logo-wrapper">
+    <img src={logo} alt="Logo" className="logo-image" />
+  </div>
           <p className="brand-text">Smart classroom energy</p>
         </header>
 

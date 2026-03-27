@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./SplashScreen.css";
+import logo from "../assets/logopdp.png";
 
 function SplashScreen() {
   const [progress, setProgress] = useState(0);
@@ -26,7 +27,10 @@ function SplashScreen() {
   return (
     <div className="splash-container">
       <div className="splash-content">
-        <div className="logo-circle"></div>
+        <div className="logo-wrapper-splash">
+  <img src={logo} alt="Logo" className="logo-image-splash" />
+</div>
+
 
         <h1 className="title">
           Smart Classroom <br /> Energy
